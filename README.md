@@ -198,4 +198,4 @@ Tamamlanan ve kalan işlemleri kısa bir PROGRESS.md dosyasında tut.
 Her önemli geliştirme aşamasında değişiklikleri Git'e kaydet. Çalışma oturumu kesilirse sonraki oturumda sıfırdan başlamadan devam edilebilsin.
 Gereksiz uzun açıklamalarla çalışma kapasiteni tüketme. Öncelikle yazılı sohbet, yerel model çalıştırma, ses sistemi ve hafıza gibi temel işlevleri tamamla. Ardından diğer özellikleri ve görsel tasarımı geliştir.
 
-Şimdi projeyi oluştur ve doğrudan geliştirmeye başla.
+Şimdi projeyi oluştur ve doğrudan geliştirmeye başla
